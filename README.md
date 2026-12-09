@@ -1,4 +1,4 @@
-## Hi there 👋
+![](https://i.pinimg.com/originals/2d/e6/a0/2de6a0ff8360a7c6da4323c3d0a1bf9b.gif)
 
 <!--
 **artemiui/artemiui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
